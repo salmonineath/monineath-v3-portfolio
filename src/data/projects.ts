@@ -33,36 +33,42 @@ export type Project = {
  */
 export const projects: Project[] = [
   {
-    id: 'placeholder-business-website',
+    id: '#1',
     category: 'Business Website',
-    title: 'Project Name (Placeholder)',
+    title: 'Wildwood',
     description:
-      'Placeholder entry. Describe the project in one or two sentences: who it is for and what problem it solves.',
-    features: ['Key feature one', 'Key feature two', 'Key feature three'],
+      'This is a company business website showcaing what the company dose, goal and mission',
+    features: ['Showcaing company goal', 'display company vision on forest'],
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     tone: 'blue',
-    placeholder: true,
+    screenshot: {
+      src: '/images/projects/wildwood.png',
+      alt: 'Wildwood homepage with a forest backdrop and the headline “Help us reforest the planet.”',
+    },
+    demoUrl: 'https://smallworld-pi.vercel.app/',
+    repositoryUrl: 'https://github.com/salmonineath/wildwood-next',
+    placeholder: false,
   },
-  {
-    id: 'placeholder-web-application',
-    category: 'Full-Stack Web Application',
-    title: 'Project Name (Placeholder)',
-    description:
-      'Placeholder entry. Summarize what the application does and the part of the stack you built.',
-    features: ['Key feature one', 'Key feature two', 'Key feature three'],
-    technologies: ['Vue.js', 'NestJS', 'PostgreSQL'],
-    tone: 'indigo',
-    placeholder: true,
-  },
-  {
-    id: 'placeholder-dashboard',
-    category: 'Dashboard',
-    title: 'Project Name (Placeholder)',
-    description:
-      'Placeholder entry. Explain what the dashboard helps people track or manage.',
-    features: ['Key feature one', 'Key feature two', 'Key feature three'],
-    technologies: ['React', 'Express.js', 'MySQL'],
-    tone: 'emerald',
-    placeholder: true,
-  },
+  // {
+  //   id: 'placeholder-web-application',
+  //   category: 'Full-Stack Web Application',
+  //   title: 'Project Name (Placeholder)',
+  //   description:
+  //     'Placeholder entry. Summarize what the application does and the part of the stack you built.',
+  //   features: ['Key feature one', 'Key feature two', 'Key feature three'],
+  //   technologies: ['Vue.js', 'NestJS', 'PostgreSQL'],
+  //   tone: 'indigo',
+  //   placeholder: true,
+  // },
+  // {
+  //   id: 'placeholder-dashboard',
+  //   category: 'Dashboard',
+  //   title: 'Project Name (Placeholder)',
+  //   description:
+  //     'Placeholder entry. Explain what the dashboard helps people track or manage.',
+  //   features: ['Key feature one', 'Key feature two', 'Key feature three'],
+  //   technologies: ['React', 'Express.js', 'MySQL'],
+  //   tone: 'emerald',
+  //   placeholder: true,
+  // },
 ]

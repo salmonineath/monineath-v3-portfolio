@@ -40,7 +40,7 @@ export function Header() {
             aria-hidden="true"
           />
           <a href="#home" className="flex items-center gap-2.5 rounded-lg" onClick={closeMenu}>
-            <LogoMark />
+            {/* <LogoMark /> */}
             <span className="font-display text-[0.95rem] font-semibold text-fg">{site.brand}</span>
           </a>
 
